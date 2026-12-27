@@ -40,32 +40,30 @@
 //
 ///////////////////////////////////////////////////
 
-#include <stdio.h>
+#include<stdio.h>
 
-int addition(int iNo1, int iNo2)
+int Addition(int iNo1, int iNo2)
 {
     int iAns = 0;
-    iAns = iNo1 + iNo2;
+
+    iAns = iNo1 + iNo2;     // Business Logic
+
     return iAns;
 }
 
 int main()
 {
-    int iValue1 =0, iValue2 =0, iResult =0;
+    int iValue1 = 0, iValue2 = 0, iResult = 0;
 
-    printf("enter the first number : \n");
-    scanf("%d", &iValue1);
+    printf("Enter first number : \n");
+    scanf("%d",&iValue1);
 
-    printf("enter the second number : \n");
-    scanf("%d", &iValue2);
+    printf("Enter second number : \n");
+    scanf("%d",&iValue2);
 
-    iResult = addition(iValue1, iValue2);
+    iResult = Addition(iValue1, iValue2);      
 
-    printf("addition is : %d\n", iResult);
+    printf("Addition is : %d\n",iResult);
 
     return 0;
-
-    
-
-
 }
