@@ -61,7 +61,7 @@ int main()
 
     iResult = addition(iValue1, iValue2);
 
-    print("addition is : %d\n", iResult);
+    printf("addition is : %d\n", iResult);
 
     return 0;
 
