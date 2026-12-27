@@ -42,9 +42,30 @@
 
 #include <stdio.h>
 
-int addition(int iNO1, int iNo2)
+int addition(int iNo1, int iNo2)
 {
     int iAns = 0;
     iAns = iNo1 + iNo2;
+    return iAns;
+}
+
+int main()
+{
+    int iValue1 =0, iValue2 =0, iResult =0;
+
+    printf("enter the first number : \n");
+    scanf("%d", &iValue1);
+
+    printf("enter the second number : \n");
+    scanf("%d", &iValue2);
+
+    iResult = addition(iValue1, iValue2);
+
+    print("addition is : %d\n", iResult);
+
+    return 0;
+
     
+
+
 }
